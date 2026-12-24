@@ -34,10 +34,10 @@ work/
 scratch/
 
 # Keep output folders in Git, but ignore generated images by default
-outputs/diary/*
-outputs/calendar/*
-!outputs/diary/.gitkeep
-!outputs/calendar/.gitkeep
+output/diary/*
+output/calendar/*
+!output/diary/.gitkeep
+!output/calendar/.gitkeep
 
 # Do NOT ignore references or inputs here.
 # references/ contains the approved visual standards.

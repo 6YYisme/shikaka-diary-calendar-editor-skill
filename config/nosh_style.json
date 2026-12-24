@@ -1,0 +1,116 @@
+{
+  "canvas": {
+    "width": 1080,
+    "height": "auto",
+    "min_height": 1707,
+    "background": "#F8F4EB",
+    "paper_texture": 0.35,
+    "paper_fibers": 0.18,
+    "horizontal_line_gap": 190,
+    "horizontal_line_color": "#E8DFD2",
+    "horizontal_line_alpha": 0.35,
+    "seed": 20261223,
+    "bottom_margin": 80
+  },
+  "colors": {
+    "text": "#6B4C38",
+    "text_soft": "#B9AA9B",
+    "text_light": "#8D7866",
+    "kcal_tag_bg": "#F8E6D7",
+    "kcal_tag_border": "#FFFDF8",
+    "pill_bg": "#EDE2D4",
+    "left_dot": "#D8CCBD",
+    "sticker_white": "#FFFEFC",
+    "shadow": "#5B4332"
+  },
+  "header": {
+    "margin_x": 66,
+    "top": 52,
+    "date_size": 34,
+    "date_label_size": 25,
+    "date_label_gap": 14,
+    "total_size": 86,
+    "target_size": 52,
+    "kcal_size": 28,
+    "total_gap": 20,
+    "brand_size": 40,
+    "brand_gap": 22,
+    "pill_font_size": 28,
+    "pill_height": 58,
+    "pill_padding_x": 22,
+    "pill_radius": 29
+  },
+  "layout": {
+    "content_top": 250,
+    "left_column_center": 305,
+    "right_column_center": 790,
+    "column_width": 380,
+    "max_sticker_height": 350,
+    "row_gap": 48,
+    "name_gap": 24,
+    "name_size": 44,
+    "name_line_height": 58,
+    "right_column_stagger": 0,
+    "left_dots_x": 62,
+    "left_dot_radius": 9,
+    "left_dot_gap": 115,
+    "left_dot_start_y": 292,
+    "left_dot_outline_width": 2,
+    "left_dot_end_margin": 170,
+    "show_dot_numbers": false
+  },
+  "sticker": {
+    "style": "dotted",
+    "border_pad": 12,
+    "outline_offset": 5,
+    "dot_size": 6,
+    "dot_gap": 12,
+    "dash_width": 4,
+    "dash_length": 14,
+    "dash_gap": 10,
+    "wobble_amplitude": 2.5,
+    "wobble_wavelength": 90,
+    "shadow_opacity": 0.14,
+    "shadow_blur": 7,
+    "shadow_offset": [
+      2,
+      5
+    ],
+    "supersample": 2
+  },
+  "kcal_tag": {
+    "font_size": 30,
+    "padding_x": 18,
+    "padding_y": 10,
+    "radius": 18,
+    "border_width": 3,
+    "shadow_opacity": 0.1,
+    "shadow_blur": 4,
+    "shadow_offset": [
+      0,
+      2
+    ],
+    "format": "{kcal}kcal",
+    "tail": true
+  },
+  "font": {
+    "path": "fonts/Yozai-Medium.ttf",
+    "fallback": [
+      "/System/Library/Fonts/Supplemental/Hannotate.ttc",
+      "/System/Library/Fonts/Supplemental/Yuanti.ttc",
+      "/System/Library/Fonts/PingFang.ttc",
+      "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc"
+    ],
+    "index": 0
+  },
+  "brand": {
+    "font_path": null,
+    "show": true
+  },
+  "label": {
+    "show": true
+  },
+  "auto_cutout": true,
+  "auto_cutout_tolerance": 60,
+  "_note": "修改本文件即可调整 NOSH 模板；sticker.style 支持 dotted/dashed，dot_size 控制圆点大小，dash_width 控制虚线粗细。"
+}

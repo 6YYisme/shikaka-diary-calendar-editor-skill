@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-23",
+  "total_kcal": 1800,
+  "target_kcal": 2000,
+  "label": "小吃家日记",
+  "brand": "nosh",
+  "foods": [
+    {"image": "foods/egg_bacon.png", "name": "培根炒蛋", "kcal": 280},
+    {"image": "foods/latte.png", "name": "拿铁", "kcal": 120},
+    {"image": "foods/beef_noodle.png", "name": "牛肉面", "kcal": 480},
+    {"image": "foods/chicken_rice.png", "name": "鸡腿青菜鸡蛋饭", "kcal": 560},
+    {"image": "foods/tomato_soup.png", "name": "番茄蔬菜汤", "kcal": 180},
+    {"image": "foods/berry_yogurt.png", "name": "莓果酸奶", "kcal": 180}
+  ]
+}
